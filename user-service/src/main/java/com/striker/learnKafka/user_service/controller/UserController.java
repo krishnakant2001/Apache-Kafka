@@ -25,7 +25,7 @@ public class UserController {
     public ResponseEntity<String> sendMessage(@PathVariable String message) {
 
         for(int i = 0; i < 10000; i++) {
-            kafkaTemplate.send(KAFKA_RANDOM_USER_TOPIC, message+i);
+            kafkaTemplate.send(KAFKA_RANDOM_USER_TOPIC, ""+i%2, message+i);
         }
 
         return ResponseEntity.ok("Message queued");
