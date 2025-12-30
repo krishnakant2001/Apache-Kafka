@@ -1,8 +1,8 @@
 package com.striker.learnKafka.user_service.service;
 
+import com.striker.learnKafka.event.UserCreatedEvent;
 import com.striker.learnKafka.user_service.dto.CreateUserRequestDto;
 import com.striker.learnKafka.user_service.entities.User;
-import com.striker.learnKafka.user_service.event.UserCreatedEvent;
 import com.striker.learnKafka.user_service.repository.UserRepository;
 import lombok.RequiredArgsConstructor;
 import org.modelmapper.ModelMapper;

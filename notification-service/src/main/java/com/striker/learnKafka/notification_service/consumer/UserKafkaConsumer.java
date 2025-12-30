@@ -1,6 +1,6 @@
 package com.striker.learnKafka.notification_service.consumer;
 
-import com.striker.learnKafka.user_service.event.UserCreatedEvent;
+import com.striker.learnKafka.event.UserCreatedEvent;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.kafka.annotation.KafkaListener;
 import org.springframework.stereotype.Service;
